@@ -7,11 +7,11 @@
 ---
 
 ## 👤 Identificação do Aluno
-*   **Nome Completo:** [Preencha aqui seu nome]
-*   **Matrícula:** [Preencha aqui sua matrícula]
-*   **Seu usuário na VM (Questão 4):** [ex.: joaosilva]
-*   **Link do seu Repositório no GitHub:** [Preencha aqui o link]
-*   **Data de Realização:** [Preencha aqui a data]
+*   **Nome Completo:** Elioenai Adalberto Silva Santos
+*   **Matrícula:** 2024333642
+*   **Seu usuário na VM (Questão 4):** elioenaisantos
+*   **Link do seu Repositório no GitHub:** https://github.com/Elioenai1233/lsor-2026.2-sysdev-elioenai-adalberto-silva-santos-avaliacao2
+*   **Data de Realização:** 23/11/2026
 
 ---
 
