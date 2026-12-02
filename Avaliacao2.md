@@ -9,7 +9,7 @@
 ## 👤 Identificação do Aluno
 *   **Nome Completo:** Elioenai Adalberto Silva Santos
 *   **Matrícula:** 2024333642
-*   **Seu usuário na VM (Questão 4):** elioenaisantos
+*   **Seu usuário na VM (Questão 4):** elioenaii
 *   **Link do seu Repositório no GitHub:** https://github.com/Elioenai1233/lsor-2026.2-sysdev-elioenai-adalberto-silva-santos-avaliacao2
 *   **Data de Realização:** 23/11/2026
 
@@ -87,8 +87,11 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q1_vm_importada.png` mostrando a janela do VirtualBox com a VM `avaliacao2-<seunome>` (memória e CPU à vista) e o console da VM com o login feito.
 
-*   **Sua resposta:**
-    [Substitua este texto pelos passos realizados, os prints e a sua frase de interpretação]
+### Resposta
+
+A máquina virtual UbuntuAvaliacao2 foi importada no VirtualBox.
+
+![Máquina virtual importada](prints/q1_vm_importada.png)
 
 ---
 
@@ -115,8 +118,19 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q2_ip_addr.png` (saída de `ip addr show` e `ip route`) e `q2_ping.png` (os testes de `ping`).
 
-*   **Sua resposta:**
-    [Comandos, tabela preenchida, prints e interpretação. Se algum ping falhar, diga em qual camada está o problema.]
+### Resposta
+
+Foram utilizados os comandos:
+
+- `ip addr show`
+- `ip route`
+- `ping`
+
+Esses comandos permitiram verificar os endereços IP, o gateway e a conectividade da máquina virtual.
+
+![Configuração IP](prints/q2_ip_addr.png)
+
+![Testes de conectividade](prints/q2_ping.png)
 
 ---
 
@@ -141,9 +155,25 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q3_netstat_antes.png`, `q3_regra_virtualbox.png`, `q3_netstat_listening.png` e `q3_ssh_w.png`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
+### Resposta
 
+Foi configurado o redirecionamento da porta 5222 do hospedeiro para a porta 22 da máquina virtual.
+
+A conexão SSH foi realizada pelo Prompt de Comando do Windows.
+
+Comandos utilizados:
+
+- `netstat -an | findstr 5222`
+- `ssh -p 5222 administrador@127.0.0.1`
+- `w`
+
+![Netstat antes](prints/q3_netstat_antes.png)
+
+![Redirecionamento de portas](prints/q3_regra_virtualbox.png)
+
+![Porta em escuta](prints/q3_netstat_listening.png)
+
+![Conexão SSH](prints/q3_ssh_w.png)
 ---
 
 ### 👥 QUESTÃO 4: Criação dos Usuários
@@ -163,8 +193,15 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q4_adduser.png` (criação do **seu** usuário) e `q4_usuarios.png` (saída do `tail`).
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
+### Resposta
+
+Foram criados os usuários utilizando o comando `adduser`.
+
+O comando `tail -n 5 /etc/passwd` foi utilizado para verificar os últimos cinco usuários cadastrados.
+
+![Criação do usuário](prints/q4_adduser.png)
+
+![Usuários cadastrados](prints/q4_usuarios.png)
 
 ---
 
@@ -183,8 +220,15 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q5_grupos.png` mostrando os comandos de criação/associação e as saídas do `id` e do `getent`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
+### Resposta
+
+Foram criados os grupos equipe-web e equipe-mobile.
+
+Os usuários foram associados aos respectivos grupos utilizando o comando `usermod -aG`.
+
+O comando `getent group` permitiu verificar os integrantes dos grupos.
+
+![Grupos criados](prints/q5_grupos.png)
 
 ---
 
@@ -208,8 +252,15 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q6_fhs.png` (raiz e links simbólicos) e `q6_mkdir_ls_r.png` (árvore criada).
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
+### Resposta
+
+Foi analisada a estrutura de diretórios do Linux e criada a estrutura de pastas do hackathon utilizando o comando `mkdir -p`.
+
+O comando `ls -R` foi utilizado para verificar os diretórios criados.
+
+![Estrutura do Linux](prints/q6_fhs.png)
+
+![Diretórios criados](prints/q6_mkdir_ls_r.png)
 
 ---
 
@@ -228,8 +279,17 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q7_antes_depois.png` (com os comandos `chown`/`chmod` e o `ls -ld` antes e depois) e `q7_readme_660.png`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
+### Resposta
+
+Foram utilizados os comandos `chown` e `chmod` para alterar os proprietários, grupos e permissões.
+
+A permissão 770 permite acesso completo ao proprietário e ao grupo, impedindo o acesso de outros usuários.
+
+A permissão 660 permite leitura e escrita ao proprietário e ao grupo.
+
+![Alteração das permissões](prints/q7_antes_depois.png)
+
+![Permissões do README](prints/q7_readme_660.png)
 
 ---
 
@@ -270,8 +330,15 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
 > **🖼️ PRINTS:** `q8_inscricao.png` (a ficha do **seu** usuário com `cat` e `pwd`) e `q8_su_x_su_hifen.png` (os dois `pwd` diferentes).
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que os dois `pwd` deram resultados diferentes.]
+### Resposta
+
+Foram criadas as fichas de inscrição utilizando o editor nano.
+
+O comando `su` troca o usuário mantendo o diretório atual, enquanto `su -` inicia uma sessão de login no diretório pessoal do usuário.
+
+![Ficha de inscrição](prints/q8_inscricao.png)
+
+![Comparação entre su e su -](prints/q8_su_x_su_hifen.png)
 
 ---
 
@@ -288,8 +355,23 @@ Usando sempre **`su -`**, execute os testes abaixo e mostre o resultado de cada 
 
 > **🖼️ PRINTS:** `q9_teste_a.png`, `q9_teste_b.png`, `q9_teste_c.png` e `q9_teste_d.png`. O prompt do usuário precisa aparecer em cada print.
 
-*   **Sua resposta:**
-    [Comandos, prints e, para cada teste, uma frase explicando por que o acesso foi permitido ou negado]
+### Resposta
+
+Foram realizados testes para verificar o isolamento entre as equipes.
+
+A usuária Ana conseguiu acessar o diretório web, mas não o diretório mobile.
+
+O visitante não conseguiu acessar os diretórios das equipes.
+
+O usuário pessoal conseguiu acessar os dois diretórios por pertencer aos dois grupos.
+
+![Teste A](prints/q9_teste_a.png)
+
+![Teste B](prints/q9_teste_b.png)
+
+![Teste C](prints/q9_teste_c.png)
+
+![Teste D](prints/q9_teste_d.png)
 
 ---
 
@@ -330,8 +412,25 @@ A coordenação precisa de uma lista com todos os inscritos, que só a equipe we
 
 > **🖼️ PRINTS:** `q10_fichas.png` (os `sudo cat`), `q10_nano.png` (o arquivo aberto no `nano`), `q10_head_tail.png` (o `cat`, o `head` e o `tail`), `q10_permissoes.png` (`ls -l` antes e depois) e `q10_teste_bruno_carla.png`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que `bruno` consegue ler a lista e `carla` não.]
+### Resposta
+
+Foi criada uma lista de inscritos utilizando o editor nano.
+
+Os comandos `cat`, `head` e `tail` foram utilizados para visualizar o conteúdo do arquivo.
+
+As permissões foram configuradas para permitir o acesso aos integrantes autorizados.
+
+Bruno conseguiu visualizar o arquivo, enquanto Carla recebeu uma mensagem de acesso negado.
+
+![Fichas dos participantes](prints/q10_fichas.png)
+
+![Lista de inscritos](prints/q10_nano.png)
+
+![Comandos de visualização](prints/q10_head_tail.png)
+
+![Permissões do arquivo](prints/q10_permissoes.png)
+
+![Teste de acesso](prints/q10_teste_bruno_carla.png)
 
 ---
 *Fim da Avaliação. Confira se o `Avaliacao2.md` e todos os prints da pasta `prints/` estão no seu repositório e envie o link direto deste arquivo no formulário indicado pelo professor, dentro do prazo.*
